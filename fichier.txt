@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    ```text
+Début
+    Initialiser longueur à 0
+    Initialiser nombre_mots à 0
+    Initialiser nombre_voyelles à 0
+    Définir la chaîne voyelles = "aeiouyAEIOUY"
+    Initialiser mot_en_cours à Faux
+
+    Afficher "Entrez une phrase qui se termine par un point ."
+    
+    Tant que vrai
+        Lire un caractère
+        Si le caractère n'est pas un seul caractère
+            Afficher "Veuillez entrer un seul caractère à la fois"
+            Continuer la boucle
+
+        Ajouter 1 à longueur
+        
+        Si le caractère est une voyelle (présente dans voyelles)
+            Ajouter 1 à nombre_voyelles
+
+        Si le caractère est un espace
+            Mettre mot_en_cours à Faux
+
+        Sinon, si le caractère est un point "."
+            Si mot_en_cours est vrai
+                Ajouter 1 à nombre_mots
+            Fin de la boucle
+
+        Sinon
+            Si mot_en_cours est faux
+                Ajouter 1 à nombre_mots
+            Mettre mot_en_cours à vrai
+
+    Afficher "Résultats :"
+    Afficher "Longueur de la phrase : " + longueur
+    Afficher "Nombre de mots : " + nombre_mots
+    Afficher "Nombre de voyelles : " + nombre_voyelles
+Fin
+```
+
+## Explication du Pseudocode
+
+1. **Initialisation** : Avant de commencer à lire la phrase, l'algorithme initialise les compteurs à zéro.
+2. **Lecture des caractères** : L'algorithme lit chaque caractère de la phrase et fait des vérifications sur chaque caractère (s'il est une voyelle, un espace ou un point).
+3. **Comptage des voyelles** : Si le caractère est une voyelle, le compteur `nombre_voyelles` est incrémenté.
+4. **Comptage des mots** : L'algorithme reconnaît un mot lorsqu'il rencontre un espace ou à la fin de la phrase.
+5. **Affichage des résultats** : Après la lecture de la phrase, l'algorithme affiche la longueur totale, le nombre de mots et le nombre de voyelles.
+
+</body>
+</html>
